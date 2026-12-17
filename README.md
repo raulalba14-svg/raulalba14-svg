@@ -19,7 +19,7 @@ No vengo del software, vengo de la planta. Sé cuándo una caída de rendimiento
 
 ![SCADA de la demo: tres líneas de envasado con la disponibilidad de cada máquina y el OEE de cada línea](scada-demo.png)
 
-🏭 **SCADA y OEE en Grafana para una planta de envasado**: planta ficticia de tres líneas, con SCADA, OEE por línea y dónde se pierde el tiempo. [Ver demo](https://narrowgladiolus364.grafana.net/public-dashboards/a340de4b791641b281b719a4c64baa8b) · [Versión móvil](https://narrowgladiolus364.grafana.net/public-dashboards/3ed97ad34f244e76bc2a9c45c4c7bb11)
+🏭 **SCADA y OEE en Grafana para una planta de envasado**: planta ficticia de tres líneas, con SCADA, OEE por línea y dónde se pierde el tiempo. [Ver demo](https://narrowgladiolus364.grafana.net/public-dashboards/a340de4b791641b281b719a4c64baa8b) · [Versión móvil](https://narrowgladiolus364.grafana.net/public-dashboards/3ed97ad34f244e76bc2a9c45c4c7bb11) · [Modelo de datos y SQL](https://github.com/raulalba14-svg/sql-oee-planta-envasado)
 
 📊 **[Dashboard de KPIs de mantenimiento para un AS/RS](https://github.com/raulalba14-svg/dashboard-kpis-mantenimiento-asrs)**: del log del WMS a MTTR, MTBF y patrones de fallo. [Demo en vivo](https://dashboard-kpis-mantenimiento-asrs-ep8nttdf9imwcwvdnhhzpx.streamlit.app/)
 

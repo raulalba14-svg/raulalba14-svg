@@ -1,5 +1,7 @@
 ## Raúl Alba Cabello
 
+> **In short:** 13+ years in industrial maintenance, now turning plant data into dashboards: downtime, failures, OEE. SQL, Grafana, Power BI and Python. Based in Spain, working remotely.
+
 **Datos de planta para mantenimiento: paradas, fiabilidad y dashboards.**
 
 Llevo más de 13 años en mantenimiento industrial, los últimos en almacenes automáticos: transelevadores, multishuttle, clasificadores y líneas de expedición. En todas las plantas he visto lo mismo: el WMS, el WCS o el GMAO registran cada parada y cada fallo, pero esa información se queda muerta en un histórico.
@@ -24,4 +26,4 @@ No vengo del software, vengo de la planta. Sé cuándo una caída de rendimiento
 📊 **[Dashboard de KPIs de mantenimiento para un AS/RS](https://github.com/raulalba14-svg/dashboard-kpis-mantenimiento-asrs)**: del log del WMS a MTTR, MTBF y patrones de fallo. [Demo en vivo](https://dashboard-kpis-mantenimiento-asrs-ep8nttdf9imwcwvdnhhzpx.streamlit.app/)
 
 ### Contacto
-[LinkedIn](https://www.linkedin.com/in/ra%C3%BAl-alba-cabello-17784575/) · [Malt](https://www.malt.com/profile/raulalbacabello)
+raulalba14+github@gmail.com · [LinkedIn](https://www.linkedin.com/in/ra%C3%BAl-alba-cabello-17784575/) · [Malt](https://www.malt.com/profile/raulalbacabello)
